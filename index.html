@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>ตารางรายรับรายจ่าย</title>
+    <style>
+        body {
+            font-family: "Sarabun", Tahoma, sans-serif;
+            background-color: #f2f4f7;
+            padding: 40px;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: auto;
+            background-color: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: center;
+            border: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        .income {
+            color: green;
+            font-weight: bold;
+        }
+
+        .expense {
+            color: red;
+            font-weight: bold;
+        }
+
+        .summary {
+            margin-top: 20px;
+            font-size: 16px;
+        }
+
+        .summary p {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>ตารางรายรับ - รายจ่าย</h1>
+
+    <table>
+        <tr>
+            <th>วันที่</th>
+            <th>รายการ</th>
+            <th>ประเภท</th>
+            <th>จำนวนเงิน (บาท)</th>
+        </tr>
+        <tr>
+            <td>30/11/2568</td>
+            <td>เงินเดือน</td>
+            <td class="income">รายรับ</td>
+            <td class="income">6,000</td>
+        </tr>
+        <tr>
+            <td>05/12/2568</td>
+            <td>ค่าอาหาร</td>
+            <td class="expense">รายจ่าย</td>
+            <td class="expense">1,500</td>
+        </tr>
+        <tr>
+            <td>15/12/2568</td>
+            <td>ค่าเดินทาง</td>
+            <td class="expense">รายจ่าย</td>
+            <td class="expense">200</td>
+        </tr>
+        <tr>
+            <td>22/12/2568</td>
+            <td>ได้รับจากพ่อ</td>
+            <td class="income">รายรับ</td>
+            <td class="income">200</td>
+        </tr>
+    </table>
+
+    <div class="summary">
+        <p><strong>รายรับรวม :</strong> 6,200 บาท</p>
+        <p><strong>รายจ่ายรวม :</strong> 1,700 บาท</p>
+        <p><strong>คงเหลือ :</strong> 4,500 บาท</p>
+    </div>
+</div>
+
+</body>
+</html>
